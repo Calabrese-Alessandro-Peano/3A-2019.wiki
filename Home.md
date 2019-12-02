@@ -16,6 +16,9 @@
 * rn "....": rimuove un file
 * cp "....": copia un file
 * mv "....": sposta un file
+* echo $PATH: mostra tutte le cartelle in cui l'interprete dei comandi va a cercare i comandi
+* PATH=$PATH":percorso_file": aggiunge al PATH il percorso citato per cercare i comandi
+* whereis "comando": mostra in quale cartella è localizzato il comando citato
 * sudo: eseguire comandi come amministratore
 * exit: esce dal ruolo
 ***
@@ -91,4 +94,17 @@ ES
     echo $nome
 
    done
+
+Ciò che viene generato e visualizzato a schermo(STD out), posso reindirizzarlo in un file, quindi salvarlo in esso
+
+comando > filename.txt
+
+Per reindirizzare ciò che viene scritto da tastiera(STD in)
+
+comando < filename.txt
+
+Per creare un proprio comando, creiamo uno script (my-script.sh), in questo modo questa combinazione di comandi viene considerato un comando assestante.
+
+$PATH è una variabile di sistema
+
 ***
