@@ -1,4 +1,6 @@
-**Strutture di una pagina HTML:**
+HTML (Hyper Text Markup Language) è il linguaggio standard per la creazione delle pagine Web (collegamento fra documenti).
+
+**Struttura di una pagina HTML:**
 
 ``<html>``
 
@@ -12,10 +14,13 @@
 
 ``<h1>Intestazione</h1>``
 
-``<p>Paragrafo.</p>``
+``<p>Paragrafo</p>``
 
-``<p>Secondo paragrafo.</p>``
+``<p>Secondo paragrafo</p>``
 
 ``</body>``
 
 ``</html>``
+
+**Elementi di una pagina HTML:**
+
