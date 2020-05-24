@@ -1,4 +1,6 @@
-JavaScript:
+# JavaScript:
+
+***
 
 Il linguaggio di programmazione di JavaScript è utilizzato per programmare pagine Web.
 
