@@ -1,4 +1,5 @@
 HTML (Hyper Text Markup Language) è il linguaggio standard per la creazione delle pagine Web (collegamento fra documenti).
+Esistono due modi per inserire 
 
 **Struttura di una pagina HTML:**
 
