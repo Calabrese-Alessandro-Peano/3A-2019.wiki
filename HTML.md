@@ -1,5 +1,9 @@
 HTML (Hyper Text Markup Language) è il linguaggio standard per la creazione delle pagine Web (collegamento fra documenti).
-Esistono due modi per inserire 
+
+Queste pagine web si creano tramite l'uso di diversi elementi, per inserire gli elementi esistono due diversi percorsi:
+
+1. Percorso relativo: inserire qualcosa di salvato sul computer
+2. Percorso assoluto: inserire qualcosa tramite il link dal browser
 
 **Struttura di una pagina HTML:**
 
