@@ -24,3 +24,67 @@ HTML (Hyper Text Markup Language) è il linguaggio standard per la creazione del
 
 **Elementi di una pagina HTML:**
 
+> Tag per dividere il testo alla riga sotto:
+
+`<div>TESTO</div>`
+
+> Tag per dividere il testo sulla stessa riga:
+
+`<span>TESTO</span>`
+
+> Come inserire un ELENCO:
+
+`<ul>`
+
+`<li>Testo</li>`
+
+`</ul>`
+
+> Come IDENTIFICARE:
+
+`<id="NomeIdentificazione">`
+
+> Come inserire un LINK:
+
+`<a href="URL">TESTO</a>`
+
+> Come inserire IMMAGINI:
+
+`<img src="NOME IMMAGINE.jpg" alt="TESTO IMMAGINE" width="NUMERO" height="NUMERO">`
+
+> Come aggiungere uno STILE (font, larghezza, altezza, colore):
+
+`"style": permette di definire alcuni parametri che verranno poi applicati nel documento
+<style="...."> `
+
+> Come inserire un BOTTONE:
+
+`<button>Testo</button>`
+
+Per utilizzare il bottone:
+
+`<botton onclick="aggiungi ()">AGGIUNGI</button>`
+
+> Come aggiungere una FUNZIONE:
+
+`<script>`
+
+`function () {`
+
+`Inserisci una funzione`
+
+`}`
+
+`</script>`
+
+Esempi di funzione da inserire:
+
+`alert("ATTENZIONE !!!");`
+
+`var nomevariabile = document.getElementById("NomeIdentificazione");`
+
+`var nomevariabile = prompt("Inserisci oggetto");`
+
+`nomevariabile.innerHTML += "<comando>""</comando>";`
+
+
