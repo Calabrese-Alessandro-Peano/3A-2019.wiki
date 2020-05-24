@@ -78,24 +78,5 @@ Per utilizzare il bottone:
 
 > Come aggiungere una FUNZIONE:
 
-`<script>`
-
-`function () {`
-
-`Inserisci una funzione`
-
-`}`
-
-`</script>`
-
-Esempi di funzione da inserire:
-
-`alert("ATTENZIONE !!!");`
-
-`var nomevariabile = document.getElementById("NomeIdentificazione");`
-
-`var nomevariabile = prompt("Inserisci oggetto");`
-
-`nomevariabile.innerHTML += "<comando>""</comando>";`
-
+`<script NOME FUNZIONE/></script>`
 
