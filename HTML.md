@@ -57,6 +57,12 @@ Queste pagine web si creano tramite l'uso di diversi elementi, ogni elemento pu√
 
 `<img src="NOME IMMAGINE.jpg" alt="TESTO IMMAGINE" width="NUMERO" height="NUMERO">`
 
+In alternativa:
+
+`alt=` 
+
+(alternativo) √® una descrizione dell'immagine, nel caso l'immagine non si possa vedere.
+
 > Come aggiungere uno STILE (font, larghezza, altezza, colore):
 
 `"style": permette di definire alcuni parametri che verranno poi applicati nel documento
