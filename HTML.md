@@ -1,4 +1,6 @@
-HTML (Hyper Text Markup Language) è il linguaggio standard per la creazione delle pagine Web (collegamento fra documenti).
+**HTML (Hyper Text Markup Language)** è il linguaggio standard per la creazione delle pagine Web (collegamento fra documenti).
+
+***
 
 Queste pagine web si creano tramite l'uso di diversi elementi, ogni elemento può possedere degli attributi (utili per specificare il file), per inserirli esistono due diversi percorsi:
 
